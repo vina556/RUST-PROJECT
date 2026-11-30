@@ -1,0 +1,75 @@
+/*fn main() {
+    let  mut x: i8 = 10;
+    
+    for i  in 0..1000 {
+        x = x + 100 ;
+    }
+    print!("x = {}", x);
+    
+}  */   
+/*fn main() {
+    let is_even: bool =true;
+    if (is_even) {
+    println!("the number is even ")
+    }
+    else if ! is_even {
+        println!("the number is odd")
+    }
+} */
+
+/* 
+fn main() {
+    for i in  0..10 {
+        print!("{}", i);
+    }
+}
+    */
+/* 
+    fn main() {
+    let a = 10;
+    let b = 5;
+
+    println!("Addition: {}", a + b);
+    println!("Subtraction: {}", a - b);
+    println!("Multiplication: {}", a * b);
+    println!("Division: {}", a / b);
+    println!("Remainder: {}", a % b);
+}
+    */
+    /* 
+    fn main() {
+    let a = 10;
+    let b = 20;
+
+    println!("{}", a > b);
+    println!("{}", a < b);
+    println!("{}",                        */
+
+    fn main() {
+        stack_fn();
+        heap_fn();
+        update_string();
+
+    }
+
+    fn stack_fn() {
+        let a  =10; 
+        let b  =20;
+        let c = a+b;
+        print!("stack function : The sum of {} and {} is {}",a,b,c);
+      }
+    fn heap_fn() {
+            let  s1  = String::from("Hello");
+            let  s2 =String::from("World");
+            let  combined =  format!("{} {}",s1,s2);
+            print!("heap function : Combined string is '{}'",combined);
+
+    }  
+    fn update_string(){
+        let mut S = String::from("Initial String");
+        println!("Before update: {}",S);
+
+        S.push_str("and someadditional text ");
+        println!("After update: {}",S);
+
+    }
