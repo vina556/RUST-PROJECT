@@ -72,6 +72,7 @@ fn main() {
         S.push_str("and someadditional text ");
         println!("After update: {}",S);
 */
+/* 
     fn main() {
         // Variable
         // - Imutable  by defAULT
@@ -80,4 +81,10 @@ fn main() {
         x += 1;
         print!("x = {}",x);
     }
-    
+    */
+    fn main() {
+        let x = 5;
+        let y= 6;
+        let z = x+y;
+        println!("{x} + {y} = {z}");
+    }
