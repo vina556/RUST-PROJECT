@@ -44,7 +44,7 @@ fn main() {
     println!("{}", a > b);
     println!("{}", a < b);
     println!("{}",                        */
-
+/* 
     fn main() {
         stack_fn();
         heap_fn();
@@ -71,5 +71,13 @@ fn main() {
 
         S.push_str("and someadditional text ");
         println!("After update: {}",S);
-
+*/
+    fn main() {
+        // Variable
+        // - Imutable  by defAULT
+        // - Use mut key to make it mutable 
+        let mut x = 5;
+        x += 1;
+        print!("x = {}",x);
     }
+    
