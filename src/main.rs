@@ -108,4 +108,11 @@ fn main() {
         let i = -1;
         let u= i as u32 ;
         print!("{i} as u32 = {u}");
+
+        //MIN AND MAX VALUES
+        let i_min = i32::MIN;
+        let u_max = u32::MAX;
+        print!("i max: {i_min}");
+        print!("u min: {u_max}");
+
     }
