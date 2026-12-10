@@ -90,7 +90,7 @@ fn main() {
         println!("{x} + {y} = {z}");
     }
     */
-
+/* 
     fn main() {
         //Scalar  data types that represent a single value
 
@@ -115,4 +115,20 @@ fn main() {
         print!("i max: {i_min}");
         print!("u min: {u_max}");
 
+    }
+    */
+
+    fn main() {
+        let mut x = u32::MAX;
+        x  += 1;
+
+        println!("u32 max: {}, x: {}", u32::MAX, x);
+
+
+        //u32::checked_add - return None on overflow
+        let x = u32::checked_add(2, 4);
+        print!("checked_add: {:?}",x);
+        //u32::Wrapping_add  - explicity allow overflow
+        let x = u32::wrapping_add(u32::MAX, 1);
+        print!("Wrapping_add: {:?}",x);
     }
