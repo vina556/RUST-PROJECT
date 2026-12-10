@@ -82,9 +82,30 @@ fn main() {
         print!("x = {}",x);
     }
     */
+    /* 
     fn main() {
         let x = 5;
         let y= 6;
         let z = x+y;
         println!("{x} + {y} = {z}");
+    }
+    */
+
+    fn main() {
+        //Scalar  data types that represent a single value
+
+        //signed integers
+        let i=8;
+        let i= -4;
+        let i2=-4;
+        let i3 = 10;
+        //Unsigned integers
+        let u8=23;
+        let u1 = 10; 
+        //Boolean
+        //Character
+        //Type Conversion 
+        let i = -1;
+        let u= i as u32 ;
+        print!("{i} as u32 = {u}");
     }
