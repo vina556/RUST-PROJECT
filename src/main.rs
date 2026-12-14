@@ -146,4 +146,121 @@ fn main() {
         //u32::Wrapping_add  - explicity allow overflow
         let x = u32::wrapping_add(u32::MAX, 1);
         print!("Wrapping_add: {:?}",x);
+    }    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    fn main() {
+      
+use soroban_sdk::{contract, contractimpl, symbol_short, Env};
+
+#[contract]
+pub struct CounterContract;
+
+#[contractimpl]
+impl CounterContract {
+
+    // Increase counter by 1
+    pub fn increment(env: Env) -> u32 {
+        let key = symbol_short!("COUNT");
+
+        let count: u32 = env.storage()
+            .instance()
+            .get(&key)
+            .unwrap_or(0);
+
+        let new_count = count + 1;
+
+        env.storage()
+            .instance()
+            .set(&key, &new_count);
+
+        new_count
+    }
+
+    // Read current counter
+    pub fn get_count(env: Env) -> u32 {
+        let key = symbol_short!("COUNT");
+
+        env.storage()
+            .instance()
+            .get(&key)
+            .unwrap_or(0)
+    }
+
+    // Reset counter
+    pub fn reset(env: Env) {
+        let key = symbol_short!("COUNT");
+
+        env.storage()
+            .instance()
+            .set(&key, &0u32);
+    }
+}
+
     }
